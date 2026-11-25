@@ -1,0 +1,12 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: auto;
+}
+
+.student-card {
+    border: 1px solid #ccc;
+    padding: 20px;
+    max-width: 400px;
+    border-radius: 8px;
+    background-color: aquamarine;
+}
